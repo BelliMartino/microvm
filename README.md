@@ -1,4 +1,4 @@
-# microvm: VM Linux su Apple Silicon (SE SCARICATA DALLE RELEASE È GIA PRECOMPILATA)
+# microvm (ex MiniVM in beta): VM Linux su Apple Silicon (SE SCARICATA DALLE RELEASE È GIA PRECOMPILATA)
 
 App SwiftUI basata su Virtualization.framework. Crea, avvia, mette in pausa e spegne VM Linux ARM64, con rete NAT, audio, cartella condivisa e disco sparse.
 
