@@ -55,6 +55,13 @@ App per macchine virtuali Linux su Apple Silicon: versione 1.1
 2. Risoluzione di bug 
 3. Accelerzione 3D attiva di default per Ubuntu e Fedora
 
+# Changelog microvm
+
+## Versione 1.1 beta 3
+- Aggiunta icona
+- Risolto bug spegnimento del disco removibile
+<img width="1024" height="1024" alt="MiniVM-icon-1024" src="https://github.com/user-attachments/assets/aa8b302e-3a69-49fb-ab1b-6e00235fa230" />
+
 
 # microvm (ex MiniVM in beta): VM Linux su Apple Silicon (SE SCARICATA DALLE RELEASE È GIA PRECOMPILATA)
 
