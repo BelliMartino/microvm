@@ -59,7 +59,7 @@ App per macchine virtuali Linux su Apple Silicon: versione 1.1
 
 ## Versione 1.1 beta 3
 - Aggiunta icona
-- Risolto bug spegnimento del disco removibile
+- Risolto bug spegnimento del disco removibile che si scollegava da sola
 <img width="1024" height="1024" alt="MiniVM-icon-1024" src="https://github.com/user-attachments/assets/aa8b302e-3a69-49fb-ab1b-6e00235fa230" />
 
 
