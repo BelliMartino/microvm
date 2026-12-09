@@ -44,3 +44,11 @@
 - **Windows non è supportato**: Virtualization.framework gestisce ufficialmente solo guest Linux e macOS.
 
 
+# Changelog microvm
+App per macchine virtuali Linux su Apple Silicon: versione 1.1
+
+# Versione 1.1 beta 2
+## Novità
+1. Cambiato il nome dell'app in alto a sinistra
+2. Risoluzione di bug 
+3. Accelerzione 3D attiva di default per Ubuntu e Fedora
