@@ -49,7 +49,7 @@ GUIDA ALLA COMPILAZIONE MANUALE SU XCODE DELLA VERSIONE 1.0 SUL FONDO DEL DOCUME
 # Changelog microvm
 App per macchine virtuali Linux su Apple Silicon: versione 1.1
 
-# Versione 1.1 beta 2
+## Versione 1.1 beta 2
 ## Novità
 1. Cambiato il nome dell'app in alto a sinistra
 2. Risoluzione di bug 
