@@ -68,7 +68,31 @@ App per macchine virtuali Linux su Apple Silicon: versione 1.1
 
 Non sono state aggiunte novità dalle ultime beta, solo correzione di bug
 
+# Changelog
 
+## 1.2 beta: microvm
+
+**Novità**
+- **VM macOS**: creazione, download dell'ultima macOS compatibile (oppure scelta di un file `.ipsw`) e installazione con barra di avanzamento.
+- **Avvio in Recovery** per le VM macOS, dal menu accanto al pulsante Avvia.
+- Creazione guidata unica per Linux e macOS, con valori consigliati diversi per ciascuno.
+- Eliminazione dell'immagine di ripristino scaricata per liberare spazio.
+- Cartella condivisa anche sulle VM macOS (compare in `/Volumes/My Shared Files`).
+- Messaggio comprensibile quando si supera il limite di 2 VM macOS accese.
+
+**Modifiche**
+- L'app si chiama ora **microvm** (prima MiniVM).
+- Le VM della 1.0 e 1.1 vengono copiate in automatico nella nuova cartella `~/Library/Application Support/microvm`. La cartella vecchia resta intatta.
+- Codice diviso in quattro file: interfaccia, modello, runner, installazione macOS.
+- Rete (NAT, Bridge, Scollegata, cambio a caldo) e dischi a caldo invariati rispetto alla 1.1.
+
+**Limiti noti**
+- Al massimo 2 VM macOS accese insieme (limite di Apple).
+- Le versioni di macOS che sono supportate in virtualizzazione sono macOS 14.2.1 Sonoma o versioni successive.
+- Il download dell'immagine macOS non si riprende se annullato.
+- Bridge di rete solo con l'entitlement `com.apple.vm.networking`.
+- Windows non supportato.
+- Compatibile con macOS 26.6 o versioni successive.
 
 
 # microvm (ex MiniVM in beta): VM Linux su Apple Silicon (SE SCARICATA DALLE RELEASE È GIA PRECOMPILATA)
