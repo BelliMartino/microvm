@@ -62,6 +62,14 @@ App per macchine virtuali Linux su Apple Silicon: versione 1.1
 - Risolto bug spegnimento del disco removibile che si scollegava da solo
 <img width="1024" height="1024" alt="MiniVM-icon-1024" src="https://github.com/user-attachments/assets/aa8b302e-3a69-49fb-ab1b-6e00235fa230" />
 
+# Changelog microvm
+
+## Aggiornamento stabile di microvm versione 1.1 build 5
+
+Non sono state aggiunte novità dalle ultime beta, solo correzione di bug
+
+
+
 
 # microvm (ex MiniVM in beta): VM Linux su Apple Silicon (SE SCARICATA DALLE RELEASE È GIA PRECOMPILATA)
 
