@@ -94,6 +94,23 @@ Non sono state aggiunte novità dalle ultime beta, solo correzione di bug
 - Windows non supportato.
 - Compatibile con macOS 26.6 o versioni successive.
 
+# Changelog
+
+## 1.2 beta 2
+
+**Novità**
+- Modifica di nome, CPU e RAM di una VM esistente.
+- Ingrandimento del disco di sistema.
+- Clonazione delle VM (nuovo MAC; per macOS nuovo identificativo macchina).
+- Istantanee del disco di sistema (copie su APFS).
+- Sospensione e ripresa delle VM, con la memoria salvata su disco (macOS 14 o successivo).
+- Uscita sicura: conferma se ci sono VM accese e finestra chiudibile senza spegnerle.
+
+**Modifiche**
+- Pannello impostazioni riorganizzato in sezioni: Generale, Risorse, Dischi, Istantanee, Rete.
+- La VM sospesa è indicata nella lista come "Sospesa".
+
+
 
 # microvm (ex MiniVM in beta): VM Linux su Apple Silicon (SE SCARICATA DALLE RELEASE È GIA PRECOMPILATA)
 
