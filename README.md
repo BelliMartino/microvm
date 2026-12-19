@@ -110,7 +110,13 @@ Non sono state aggiunte novità dalle ultime beta, solo correzione di bug
 - Pannello impostazioni riorganizzato in sezioni: Generale, Risorse, Dischi, Istantanee, Rete.
 - La VM sospesa è indicata nella lista come "Sospesa".
 
+# Changelog
 
+## 1.2 beta 3
+
+- corretti numerosi bug riscontrati su 1.2 beta 2
+- aggiunto il numero beta e build esatti nelle info dell'applicazione (in app la versione sul fondo dell'elenco delle VM verrà mostrata lo stesso come 1.2 beta 2 essendo questa una correzione all'ultimo minuto)
+- correzioni di sistema
 
 # microvm (ex MiniVM in beta): VM Linux su Apple Silicon (SE SCARICATA DALLE RELEASE È GIA PRECOMPILATA)
 
