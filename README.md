@@ -118,6 +118,29 @@ Non sono state aggiunte novità dalle ultime beta, solo correzione di bug
 - aggiunto il numero beta e build esatti nelle info dell'applicazione (in app la versione sul fondo dell'elenco delle VM verrà mostrata lo stesso come 1.2 beta 2 essendo questa una correzione all'ultimo minuto)
 - correzioni di sistema
 
+# Changelog
+
+## 1.2
+
+**Novità**
+- **VM macOS**: creazione, download dell'ultima macOS compatibile (o scelta di un file `.ipsw`) e installazione con barra di avanzamento. Avvio in Recovery.
+- **Istantanee** del disco di sistema.
+- **Clonazione** delle VM (nuovo indirizzo MAC; per macOS nuovo identificativo macchina).
+- **Sospensione e ripresa** con la memoria salvata su disco (macOS 14 o successivo).
+- Modifica di **nome, CPU e RAM** di una VM esistente; **ingrandimento del disco**.
+- **Uscita sicura**: conferma se ci sono VM accese; la finestra si può chiudere senza spegnerle.
+- Cartella condivisa anche sulle VM macOS (non su macOS 12).
+- Compatibilità con guest macOS 12 (tastiera USB al posto di quella "Mac").
+- Eliminazione dell'immagine macOS scaricata, per liberare spazio.
+- Messaggio comprensibile al superamento del limite di 2 VM macOS.
+
+**Modifiche**
+- L'app si chiama ora **microvm** (prima MiniVM).
+- Creazione guidata unica per Linux e macOS.
+- Pannello impostazioni riorganizzato in sezioni: Generale, Risorse, Dischi, Istantanee, Rete.
+- Le VM della 1.0 e 1.1 vengono copiate in automatico in `~/Library/Application Support/microvm`. La cartella vecchia resta intatta.
+- Codice diviso in quattro file.
+
 # microvm (ex MiniVM in beta): VM Linux su Apple Silicon (SE SCARICATA DALLE RELEASE È GIA PRECOMPILATA)
 
 ## PER LA RICOMPILAZIONE MANUALE UTILIZZARE I FILE MiniVM O NON ANDRÀ A BUON FINE!
